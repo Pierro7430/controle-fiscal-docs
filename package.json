@@ -1,0 +1,14 @@
+{
+  "name": "controle-fiscal-docs",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm -w @cfd/api run dev",
+    "dev:worker": "npm -w @cfd/worker run dev",
+    "lint": "echo \"lint later\"",
+    "test": "echo \"tests later\""
+  }
+}
