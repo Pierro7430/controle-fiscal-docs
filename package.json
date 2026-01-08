@@ -10,5 +10,9 @@
     "dev:worker": "npm -w @cfd/worker run dev",
     "lint": "echo \"lint later\"",
     "test": "echo \"tests later\""
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.0.0"
   }
 }

@@ -1,0 +1,20 @@
+{
+  "name": "@cfd/worker",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@cfd/contracts": "0.0.0",
+    "@cfd/core": "0.0.0",
+    "@cfd/platform": "0.0.0",
+    "pino": "^9.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}

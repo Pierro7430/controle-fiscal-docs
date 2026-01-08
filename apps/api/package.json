@@ -1,0 +1,24 @@
+{
+  "name": "@cfd/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@cfd/contracts": "0.0.0",
+    "@cfd/core": "0.0.0",
+    "@cfd/platform": "0.0.0",
+    "@fastify/cors": "^10.0.0",
+    "@fastify/env": "^5.0.0",
+    "@fastify/helmet": "^12.0.0",
+    "@fastify/sensible": "^6.0.0",
+    "fastify": "^5.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}

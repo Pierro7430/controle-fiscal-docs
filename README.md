@@ -101,13 +101,19 @@ Lancer l’infrastructure locale :
 
 docker compose up -d
 
+npm install
+npm run dev:api
+npm run dev:worker
+
 Services accessibles :
 
-Keycloak : http://localhost:8080
+Keycloak : http://localhost:8180
 
 MinIO Console : http://localhost:9001
 
 PostgreSQL : localhost:5432
+
+Les dépendances internes utilisent 0.0.0 (et non workspace:*) car npm (11.6.x) peut lever EUNSUPPORTEDPROTOCOL sur workspace:.
 
 Structure actuelle du repository
 
